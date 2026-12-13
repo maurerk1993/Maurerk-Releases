@@ -4,7 +4,7 @@
 
 On the latest release page, choose the **Maurerk-Setup** file to install. If you have version 0.3.0 or earlier, quit it from the system tray first. Open Maurerk Game Launcher from the Windows Start menu.
 
-Maurerk checks for signed updates at startup and every 90 minutes while running. Use the settings cog to change your preferences. Close sends the launcher to the tray by default. Choose **Quit** from the tray to finish a downloaded update, then open the launcher again.
+Maurerk checks for signed updates at startup and every 90 minutes while running. Use the settings cog to change your preferences. Close sends the launcher to the tray by default. From 0.5.0 onward, choose **Restart and update** when the download is ready to return to Games automatically. **Quit** installs the update and leaves the launcher closed. On 0.3.1 and 0.4.0, quit from the tray after downloading and reopen Maurerk once to get this feature.
 
 Project PineLoot (Codename) is in development and is not available to install yet.
 
