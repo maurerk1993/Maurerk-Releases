@@ -6,6 +6,6 @@ On the latest release page, choose the **Maurerk-Setup** file to install. If you
 
 Maurerk checks for signed updates at startup and every 90 minutes while running. Use the settings cog to change your preferences. Close sends the launcher to the tray by default. From 0.5.0 onward, choose **Restart and update** when the download is ready to return to Games automatically. **Quit** installs the update and leaves the launcher closed. On 0.3.1 and 0.4.0, quit from the tray after downloading and reopen Maurerk once to get this feature.
 
-Project PineLoot (Codename) is in development and is not available to install yet.
+Westfield is in development. The demo is coming soon.
 
 The Windows installer is currently unsigned. You can check its SHA-256 hash against the release notes. The separate Maurerk.exe and releases.json assets are used by the built-in updater.
